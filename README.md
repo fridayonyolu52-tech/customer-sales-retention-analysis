@@ -91,7 +91,7 @@ The final dashboard presents five key visualisations:
 
 ## Tools and Techniques
 
-**Primary tool:** Microsoft Excel 2019
+**Primary tool:** Microsoft Excel 
 
 Techniques used:
 
